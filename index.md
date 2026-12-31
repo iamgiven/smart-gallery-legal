@@ -1,6 +1,6 @@
 # Smart Gallery
 
-Legal information for Smart Gallery, by Given Software.
+Legal information for Smart Gallery, by OysterLab.
 
 - [Privacy Policy](privacy-policy)
 - [Kebijakan Privasi (Bahasa Indonesia)](kebijakan-privasi)
