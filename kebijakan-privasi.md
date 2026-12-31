@@ -3,7 +3,7 @@
 **Smart Gallery**  
 Berlaku sejak: 31 Desember 2026
 
-Smart Gallery ("aplikasi") adalah galeri foto yang dikembangkan oleh OysterLab. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan foto dan data Anda.
+Smart Gallery ("aplikasi"), di Google Play bernama "Gallery - Smart Search, Vault", adalah galeri foto yang dikembangkan oleh OysterLab. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan foto dan data Anda.
 
 ## Ringkasnya
 

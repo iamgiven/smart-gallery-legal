@@ -3,7 +3,7 @@
 **Smart Gallery**  
 Effective date: December 31, 2026
 
-Smart Gallery ("the app") is a photo gallery developed by OysterLab. This policy says what the app does with your photos and other data.
+Smart Gallery ("the app"), listed on Google Play as "Gallery - Smart Search, Vault", is a photo gallery developed by OysterLab. This policy says what the app does with your photos and other data.
 
 ## In short
 
