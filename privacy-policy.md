@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Smart Gallery**  
-Effective date: December 31, 2026
+Effective date: January 1, 2027
 
 Smart Gallery ("the app"), listed on Google Play as "Gallery - Smart Search, Vault", is a photo gallery developed by OysterLab. This policy says what the app does with your photos and other data.
 
@@ -18,6 +18,8 @@ Smart Gallery ("the app"), listed on Google Play as "Gallery - Smart Search, Vau
 - Private albums are encrypted on your phone. We don't know your password and can't open them or reset it.
 
 What the app works out (the search index, the text found in photos, the names of places) is kept in the app's own storage and is deleted when you uninstall the app. Encrypted private albums stay in a hidden folder in Documents after that, so you can open them again; delete that folder if you no longer want them.
+
+If you turn on "Keep index progress", an encrypted copy of the search index, with the text found in photos if you search for text, is kept in Documents. It holds no photos, only your password opens it, and it stays after you uninstall the app until you delete it or turn this off. It is off unless you turn it on.
 
 ## When the app uses the internet
 

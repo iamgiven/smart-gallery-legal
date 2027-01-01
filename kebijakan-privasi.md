@@ -1,7 +1,7 @@
 # Kebijakan Privasi
 
 **Smart Gallery**  
-Berlaku sejak: 31 Desember 2026
+Berlaku sejak: 1 Januari 2027
 
 Smart Gallery ("aplikasi"), di Google Play bernama "Gallery - Smart Search, Vault", adalah galeri foto yang dikembangkan oleh OysterLab. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan foto dan data Anda.
 
@@ -18,6 +18,8 @@ Smart Gallery ("aplikasi"), di Google Play bernama "Gallery - Smart Search, Vaul
 - Album privat dienkripsi di ponsel Anda. Kami tidak tahu kata sandi Anda dan tidak bisa membuka album atau mengatur ulang kata sandinya.
 
 Hasil olahan aplikasi (indeks pencarian, teks di foto, nama tempat) disimpan di penyimpanan milik aplikasi dan terhapus saat aplikasi dihapus. Album privat yang terenkripsi tetap ada di folder tersembunyi di Documents supaya bisa dibuka lagi; hapus folder itu jika Anda tidak memerlukannya lagi.
+
+Jika Anda menyalakan "Keep index progress", salinan terenkripsi dari indeks pencarian, beserta teks di foto jika pencarian teks dinyalakan, disimpan di Documents. Isinya tanpa foto, hanya bisa dibuka dengan kata sandi Anda, dan tetap ada setelah aplikasi dihapus sampai Anda menghapusnya atau mematikan salinannya. Fitur ini mati kecuali Anda menyalakannya.
 
 ## Kapan aplikasi memakai internet
 
